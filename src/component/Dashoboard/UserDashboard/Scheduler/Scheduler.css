@@ -1,0 +1,26 @@
+/* src/components/Scheduler.css */
+
+.scheduler {
+  padding: 0px;
+}
+
+.worker-section {
+  margin-bottom: 0px;
+}
+
+.worker-name {
+  font-weight: bold;
+}
+
+.shifts-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.day-container {
+  margin: 5px;
+}
+
+.day {
+  font-weight: bold;
+}

@@ -1,0 +1,25 @@
+/* WorkerShift.css */
+
+.worker-shift {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.worker {
+  margin-bottom: 10px;
+}
+
+.shift {
+  padding: 5px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.worker h4 {
+  margin: 0;
+}
+
+.worker-shift h3 {
+  margin: 0;
+}

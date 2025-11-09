@@ -1,0 +1,96 @@
+.scheduler {
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.controls label {
+  margin-right: 8px;
+  min-width: 80px;
+  border: 1px solid;
+  border-radius: 5px;
+  padding: 0 15px;
+}
+.controls input {
+    max-width: 60px;
+}
+.calendar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.days {
+  display: flex;
+  gap: 10px;
+}
+
+.worker-name-placeholder {
+  width: 100px; /* Adjust based on your worker name width */
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.day div, .activities {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+}
+.activities {
+    padding: 0;
+}
+.activities h2 {
+
+}
+.activities ul, .activities li {
+    list-style-type: none;
+}
+.day.disabled {
+  background-color: #e0e0e0;
+  color: #999;
+}
+
+.worker-shift {
+  display: flex;
+  align-items: center;
+}
+
+.worker-name {
+  width: 150px;
+  text-align: left;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border: 1px solid;
+  border-radius: 5px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.shifts {
+  display: flex;
+  gap: 10px;
+  flex: 1;
+}
+
+.shift {
+  flex: 1;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.shift.disabled {
+  background-color: #e0e0e0;
+  color: #999;
+}

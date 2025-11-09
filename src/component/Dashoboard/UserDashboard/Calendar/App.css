@@ -1,0 +1,29 @@
+/* src/App.css */
+
+.scheduler {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.employee-list {
+  width: 200px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.employee {
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.calendar {
+  flex: 1;
+  margin-left: 20px;
+}

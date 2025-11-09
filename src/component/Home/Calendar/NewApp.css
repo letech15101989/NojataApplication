@@ -1,0 +1,60 @@
+/* App.css */
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.calendar-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+/* WeeklyCalendar.css */
+.week {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.week-content {
+  min-height: 100px;
+  border: 1px dashed #ddd;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+/* MonthlyCalendar.css */
+.month {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.month-content {
+  min-height: 100px;
+  border: 1px dashed #ddd;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+/* ItemList.css */
+.item-list {
+  border: 1px solid #eee;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.draggable-item {
+  background-color: #f2f2f2;
+  border: 1px solid #ccc;
+  padding: 5px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.draggable-item:hover {
+  background-color: #e0e0e0;
+}

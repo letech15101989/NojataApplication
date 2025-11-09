@@ -1,0 +1,24 @@
+/* MyCalendar.css */
+.my-calendar-container {
+  height: 600px; /* Set the height of the calendar container */
+  padding: 20px; /* Add padding around the calendar */
+}
+
+/* Customize the event styles */
+.rbc-event {
+  background-color: #007bff; /* Blue background color */
+  color: #fff; /* White text color */
+  border: none; /* Remove border */
+  border-radius: 4px; /* Add border radius */
+}
+
+/* Customize the event title */
+.rbc-event-content {
+  font-size: 14px; /* Adjust font size */
+  font-weight: bold; /* Make text bold */
+}
+
+/* Customize the selected slot */
+.rbc-slot-selecting {
+  background-color: rgba(0, 123, 255, 0.1); /* Light blue background color */
+}

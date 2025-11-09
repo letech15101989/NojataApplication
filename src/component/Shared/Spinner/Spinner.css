@@ -1,0 +1,13 @@
+.spinner {
+    width: 70px;
+    height: 70px;
+    border: 8px solid rgba(116, 86, 247, 0.2);
+    border-top: 8px solid #7456F7;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

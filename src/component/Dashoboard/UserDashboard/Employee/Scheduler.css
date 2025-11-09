@@ -1,0 +1,44 @@
+.scheduler-container {
+  margin-top: 20px;
+}
+
+.scheduler-calendar {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  height: 600px;
+}
+
+.resource-list {
+  list-style: none;
+  padding: 0;
+}
+
+.resource-list li {
+  margin-bottom: 10px;
+}
+
+.resource-list li:before {
+  content: "\25CF";
+  margin-right: 5px;
+}
+
+.resource-list li:hover {
+  cursor: pointer;
+  color: #007bff;
+}
+
+.resource-list li.active {
+  font-weight: bold;
+}
+
+.resource-list li.active:before {
+  content: "\25CF";
+  margin-right: 5px;
+  color: #007bff;
+}
+
+.resource-list li:hover:before {
+  content: "\25CF";
+  margin-right: 5px;
+  color: #007bff;
+}
